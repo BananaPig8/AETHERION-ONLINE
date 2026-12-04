@@ -1,0 +1,6 @@
+# Technical design — draft 0.1
+Unity C# URP (exact editor version pending). Prototype scripts imported into a Unity project created with the URP template. Use Input System; source adapter separated from movement. CharacterController for local prototype; not deterministic network simulation. Later server-authoritative game simulation, validated commands, prediction/reconciliation spike, ASP.NET Core modular backend, PostgreSQL, Docker; Redis optional. No networking package selected yet. Persistent items have stable IDs; definitions data-driven. ES/EN and rebindable input planned. Never trust client for inventory, rewards or damage.
+## Acceptance for 0.0.1
+Create URP project and commit generated settings and .meta files; run editor compile; verify movement, sprint, jump, grounded state and orbit camera in test scene; verify keyboard/mouse and document limitations; build Windows executable. Add test coverage and network command validation before marking complete.
+## Dashboard
+Separate repository manages tasks. Shared API/D1 not yet configured; never put service credentials in public code.
